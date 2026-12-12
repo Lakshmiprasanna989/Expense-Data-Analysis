@@ -1,0 +1,22 @@
+TESTING EVIDENCE
+================
+
+The included test suite is in test_cleaning.py.
+Run it using: python -m unittest -v
+
+Normal cases:
+1. Valid expense rows remain in the cleaned dataset.
+2. Text whitespace is removed (for example, " Food " becomes "Food").
+3. Category totals are calculated and sum to the cleaned expense total.
+
+Boundary / edge cases:
+1. Duplicate transaction ID: only the first occurrence is retained.
+2. Missing category: replaced with "Other".
+3. Missing amount: filled with the median of valid amounts.
+4. Zero amount: retained as a valid boundary value.
+5. Missing required column: raises ValueError.
+6. Missing/invalid date: row is removed by the cleaning rule.
+7. Negative amount: row is removed by the cleaning rule.
+
+Expected test result:
+All six automated unit tests should pass when dependencies are installed.

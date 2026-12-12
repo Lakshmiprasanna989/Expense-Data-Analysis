@@ -1,0 +1,18 @@
+transaction_id,date,category,amount,description
+T001,2026-12-01,Food,250.0,Lunch
+T002,2026-12-01,Transport,80.0,Bus fare
+T003,2026-12-02,Shopping,1200.0,Clothes
+T004,2026-12-02,Food,180.0,Breakfast
+T005,2026-12-03,Entertainment,350.0,Movie
+T006,2026-12-03,Food,210.0,Dinner - amount missing
+T007,2026-12-04,Other,90.0,Category missing
+T008,2026-12-04,Transport,60.0,Auto fare
+T009,2026-12-05,Utilities,500.0,Mobile recharge
+T010,2026-12-05,Shopping,450.0,Groceries
+T011,2026-12-06,Food,220.0,Lunch
+T012,2026-12-06,Entertainment,300.0,Music subscription
+T013,2026-12-07,Transport,75.0,Metro
+T014,2026-12-07,Food,200.0,Dinner
+T015,2026-12-08,Utilities,650.0,Electricity share
+T016,2026-12-09,Shopping,150.0,Whitespace in category
+T017,2026-12-09,Food,0.0,Boundary case: zero expense
